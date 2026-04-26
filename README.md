@@ -27,7 +27,7 @@
 - Jupyter Notebook
 
 ### GitHub 仓库
-https://github.com/[yuansu6]/dshw--panel
+https://github.com/yuansu6/dshw--panel
 
 
 ### 主要发现（3-5 条）
